@@ -4,21 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Monsif Tahir — Cybersecurity engineering portfolio, detection engineering, application security and incident response.">
+<meta name="theme-color" content="#f6f8f9">
 <title>Monsif Tahir | Cybersecurity Portfolio</title>
+<script>
+try {
+  const saved = localStorage.getItem('theme');
+  document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+} catch (_) {
+  document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
+</script>
 <style>
 :root{color-scheme:light;--bg:#f6f8f9;--paper:#fff;--ink:#122535;--muted:#506271;--accent:#006f69;--line:#d5e0e4;--dark:#102a36}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--accent);text-underline-offset:4px}a:focus-visible{outline:3px solid #4abdb4;outline-offset:4px}h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.16;letter-spacing:-.025em}h1{font-size:clamp(2.7rem,6vw,5rem);margin-bottom:20px}h2{font-size:clamp(1.8rem,3.6vw,2.5rem)}h3{font-size:1.25rem}.wrap{max-width:1060px;padding:0 28px;margin:auto}header{background:var(--paper);border-bottom:1px solid var(--line)}nav{display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:70px;flex-wrap:wrap;padding:12px 0}.brand{font-weight:800;text-decoration:none;color:var(--ink)}.brand span{color:var(--accent)}nav ul{list-style:none;padding:0;margin:0;display:flex;gap:20px;flex-wrap:wrap}nav li a{color:var(--muted);text-decoration:none;font-size:.92rem}.hero{background:var(--dark);color:white;padding:74px 0 65px}.hero-grid{display:grid;grid-template-columns:1.5fr .85fr;gap:44px;align-items:center}.kicker{text-transform:uppercase;font-size:.75rem;font-weight:800;letter-spacing:.18em;color:#62d8ca}.hero p{color:#cfdee2;font-size:1.13rem;max-width:660px}.hero strong{color:#fff}.hero-card{border:1px solid #46616d;padding:26px;background:#173744;border-radius:7px}.hero-card h2{color:#fff;font-size:1rem;letter-spacing:0}.hero-card p{font-size:.95rem;margin:10px 0}.signal{display:inline-block;background:#64d9bf;width:9px;height:9px;border-radius:50%;margin-right:9px}.button{display:inline-block;padding:12px 18px;border-radius:5px;background:#81e9d7;color:#102a36;font-weight:750;text-decoration:none;margin:9px 12px 0 0}.button.secondary{background:transparent;border:1px solid #8aabb5;color:white}main section{padding:58px 0;border-bottom:1px solid var(--line)}.label{font-size:.76rem;text-transform:uppercase;letter-spacing:.14em;font-weight:800;color:var(--accent);margin-bottom:8px}.lead{color:var(--muted);max-width:740px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:24px}.card h3{margin-bottom:10px}.card p{color:var(--muted);margin-bottom:12px}.card .meta{font-size:.79rem;letter-spacing:.04em;font-weight:750;color:var(--accent)}.tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0}.tag{border:1px solid var(--line);border-radius:4px;padding:3px 8px;font-size:.78rem;color:var(--muted);background:#fafcfd}.wide{grid-column:1/-1}.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.skills h3{font-size:1rem;margin-bottom:7px}.skills p{font-size:.92rem}.muted{color:var(--muted)}footer{background:var(--dark);color:#d6e2e7;padding:36px 0}footer a{color:#81e9d7}.note{font-size:.92rem;color:var(--muted)}
 @media(max-width:720px){.wrap{padding:0 20px}.hero{padding:45px 0}.hero-grid,.grid,.skills{grid-template-columns:1fr;gap:16px}.hero-card{padding:20px}.hero p{font-size:1.04rem}nav ul{gap:13px}main section{padding:36px 0}.card{padding:20px}.wide{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0c1920;--paper:#142630;--ink:#ecf5f4;--muted:#afc3c9;--accent:#77ddca;--line:#304751;--dark:#09151c}
+body{transition:background-color .2s,color .2s}
+.wrap{max-width:1120px}
+nav{min-height:76px}.nav-actions{display:flex;align-items:center;gap:24px}.theme-toggle{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:inherit;font-size:.85rem;font-weight:700;cursor:pointer;white-space:nowrap}.theme-toggle:hover{border-color:var(--accent)}
+.hero{position:relative;overflow:hidden;padding:clamp(68px,9vw,110px) 0}.hero:after{content:"";position:absolute;width:500px;height:500px;right:-160px;top:-270px;border:1px solid #81e9d72b;border-radius:50%;box-shadow:0 0 0 90px #81e9d708,0 0 0 180px #81e9d708;pointer-events:none}.hero-grid{position:relative;z-index:1;gap:70px}.hero-card{border-radius:14px;box-shadow:0 22px 50px #0002}.hero p{max-width:650px}.button{border-radius:8px}.button:hover{filter:brightness(1.1)}
+.hero-card .spotlight-label{color:#8ce9d8;font-size:.73rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.hero-card h2{font-size:1.4rem;line-height:1.2}.hero-card .spotlight-link{display:inline-block;margin:8px 0 18px;color:#91e9d9;font-weight:750}.hero-card .availability{border-top:1px solid #49636e;padding-top:15px;margin-top:2px}
+main section{padding:76px 0;scroll-margin-top:20px}.grid{gap:20px}.card{border-radius:12px;padding:28px;box-shadow:0 14px 38px #102a360d}.tag{border:0;border-radius:6px;background:#edf3f3;font-weight:650}:root[data-theme="dark"] .tag{background:#1b3440}.card a{font-weight:750}.skills{gap:20px}.skills .card{box-shadow:none}
+footer{padding:52px 0}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:28px}.footer-links{display:flex;flex-wrap:wrap;gap:20px}.footer-links a{white-space:nowrap;font-weight:700}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr;gap:32px}.hero-card{max-width:490px}.skills{grid-template-columns:1fr}}
+@media(max-width:620px){nav{align-items:flex-start}.nav-actions{width:100%;justify-content:space-between;gap:12px}nav ul{gap:13px}.theme-toggle{font-size:.8rem}.hero{padding:56px 0}.footer-inner{align-items:flex-start;flex-direction:column}main section{padding:52px 0}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav aria-label="Main navigation"><a class="brand" href="#top">MT<span>.</span> / Security</a><ul><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#credentials">Credentials</a></li></ul></nav></div></header>
-<section class="hero" id="top"><div class="wrap hero-grid"><div><p class="kicker">Cybersecurity engineering · Morocco</p><h1>Monsif Tahir</h1><p>I study how systems fail, then use that understanding to build better defenses. My focus is <strong>incident response, detection engineering and application security.</strong></p><a class="button" href="#projects">Explore my work ↓</a><a class="button secondary" href="https://github.com/neo848">GitHub ↗</a></div><aside class="hero-card"><h2><span class="signal"></span>Open to a final-year internship</h2><p>4–6 months · 2027</p><p>Final-year engineering student<br>ENSA Oujda · Cybersecurity</p><p>Interested in resilient digital services and critical infrastructure.</p></aside></div></section>
+<header><div class="wrap"><nav aria-label="Main navigation"><a class="brand" href="#top">MT<span>.</span> / Security</a><div class="nav-actions"><ul><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#credentials">Credentials</a></li></ul><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button></div></nav></div></header>
+<section class="hero" id="top"><div class="wrap hero-grid"><div><p class="kicker">Cybersecurity engineering · Morocco</p><h1>Monsif Tahir</h1><p>I study how systems fail, then use that understanding to build better defenses. My focus is <strong>incident response, detection engineering and application security.</strong></p><a class="button" href="https://hackerone.com/kolchylilah?type=user" target="_blank" rel="noopener noreferrer">View my HackerOne profile ↗</a><a class="button secondary" href="#projects">Explore my work ↓</a><a class="button secondary" href="https://github.com/neo848" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div><aside class="hero-card"><p class="spotlight-label">Featured security research</p><h2>HackerOne profile</h2><p>Web and API vulnerability research in authorized programs, with a focus on access control and responsible disclosure.</p><a class="spotlight-link" href="https://hackerone.com/kolchylilah?type=user" target="_blank" rel="noopener noreferrer">Explore my profile ↗</a><p class="availability"><span class="signal" aria-hidden="true"></span>Open to a final-year internship · 2027</p><p>ENSA Oujda · Cybersecurity</p></aside></div></section>
 <main class="wrap">
 <section id="experience"><p class="label">01 / Experience</p><h2>From vulnerability research to detection</h2><div class="grid">
 <article class="card"><p class="meta">INTERNSHIP · JUL–SEP 2026</p><h3>Near Secure</h3><p>Developed an ELK-based SIEM lab for Active Directory in an isolated test environment. Centralized Windows event logs and built dashboards to identify unusual sign-ins and authentication failures.</p><div class="tags"><span class="tag">ELK</span><span class="tag">Active Directory</span><span class="tag">Winlogbeat</span></div></article>
-<article class="card"><p class="meta">INDEPENDENT SECURITY RESEARCH</p><h3>HackerOne</h3><p>Investigate web and API access controls in authorized programs. I have discovered and responsibly reported vulnerabilities; my research includes authentication, authorization and GraphQL APIs.</p><div class="tags"><span class="tag">Burp Suite</span><span class="tag">API security</span><span class="tag">Responsible disclosure</span></div></article>
+<article class="card"><p class="meta">INDEPENDENT SECURITY RESEARCH</p><h3>HackerOne</h3><p>Investigate web and API access controls in authorized programs. I have discovered and responsibly reported vulnerabilities; my research includes authentication, authorization and GraphQL APIs.</p><p><a href="https://hackerone.com/kolchylilah?type=user" target="_blank" rel="noopener noreferrer">View HackerOne profile ↗</a></p><div class="tags"><span class="tag">Burp Suite</span><span class="tag">API security</span><span class="tag">Responsible disclosure</span></div></article>
 </div></section>
 <section id="projects"><p class="label">02 / Selected work</p><h2>Projects and research interests</h2><p class="lead">A selection of practical experience and areas I am developing. Private program and internship information is not published here.</p><div class="grid">
 <article class="card"><p class="meta">PROJECT STUDY · IN DEVELOPMENT</p><h3>Hybrid application-layer DDoS detection</h3><p>Studying how to combine rule-based detection with machine learning trained on legitimate HTTP traffic. The planned evaluation compares false positives and alert latency across methods.</p><div class="tags"><span class="tag">Python</span><span class="tag">ML</span><span class="tag">HTTP logs</span></div></article>
@@ -30,8 +49,27 @@
 <div class="card"><h3>Detection &amp; response</h3><p>Elastic Stack, Windows logs, Active Directory, Sysmon, Splunk, Sigma</p></div>
 <div class="card"><h3>Application security</h3><p>Burp Suite, HTTP, APIs, access control, vulnerability reporting</p></div>
 <div class="card"><h3>Engineering</h3><p>Python, Linux, Docker, TCP/IP, Wireshark, machine learning fundamentals</p></div>
-</div><div class="card" style="margin-top:18px"><p class="meta">EDUCATION &amp; CERTIFICATION</p><h3>ENSA Oujda · Université Mohammed Premier</h3><p>Engineering degree in Information Security and Cybersecurity (expected 2027).</p><p><a href="https://www.credly.com/badges/4e1d0a7d-0fc4-4683-966e-b3be0897cd43">Google Cybersecurity Professional Certificate ↗</a></p><p class="note">Arabic (native) · French (fluent) · English (technical)</p></div>
+</div><div class="card" style="margin-top:18px"><p class="meta">EDUCATION &amp; CERTIFICATION</p><h3>ENSA Oujda · Université Mohammed Premier</h3><p>Engineering degree in Information Security and Cybersecurity (expected 2027).</p><p><a href="https://www.credly.com/badges/4e1d0a7d-0fc4-4683-966e-b3be0897cd43" target="_blank" rel="noopener noreferrer">Google Cybersecurity Professional Certificate ↗</a></p><p class="note">Arabic (native) · French (fluent) · English (technical)</p></div>
 </section>
 </main>
-<footer><div class="wrap"><h2 style="font-size:1.45rem">Let's connect</h2><p>Interested in cybersecurity engineering internships and defensive security research.</p><a href="https://github.com/neo848">Find me on GitHub ↗</a></div></footer>
+<footer><div class="wrap footer-inner"><div><h2 style="font-size:1.45rem">Let's connect</h2><p>Interested in cybersecurity engineering internships and defensive security research.</p></div><div class="footer-links"><a href="https://hackerone.com/kolchylilah?type=user" target="_blank" rel="noopener noreferrer">HackerOne ↗</a><a href="https://github.com/neo848" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></footer>
+<script>
+const themeToggle = document.getElementById('theme-toggle');
+const themeColor = document.querySelector('meta[name="theme-color"]');
+function updateThemeButton() {
+  const dark = document.documentElement.dataset.theme === 'dark';
+  themeToggle.setAttribute('aria-pressed', String(dark));
+  themeToggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  themeToggle.querySelector('.theme-icon').textContent = dark ? '☀' : '☾';
+  themeToggle.querySelector('.theme-label').textContent = dark ? 'Light mode' : 'Dark mode';
+  themeColor.setAttribute('content', dark ? '#0c1920' : '#f6f8f9');
+}
+themeToggle.addEventListener('click', () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem('theme', next); } catch (_) {}
+  updateThemeButton();
+});
+updateThemeButton();
+</script>
 </body></html>
